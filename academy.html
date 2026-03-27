@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="ЕкоЛайфТракър – образователен модул с ключови понятия и мини-викторина по устойчиво развитие."
+    />
+    <title>Еко Академия – ЕкоЛайфТракър</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Към съдържанието</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">ELT</div>
+          <div class="brand-text">
+            <div class="brand-name">ЕкоЛайфТракър</div>
+            <div class="brand-tagline">Информираност • Образование • Действие</div>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Основна навигация">
+          <a class="nav-link" href="index.html">Начало</a>
+          <a class="nav-link" href="info.html">Информация</a>
+          <a class="nav-link is-active" href="academy.html">Еко Академия</a>
+          <a class="nav-link" href="challenges.html">Предизвикателства</a>
+          <a class="nav-link" href="stats.html">Статистика</a>
+          <a class="nav-link" href="profile.html">Профил</a>
+        </nav>
+
+        <div class="auth-mini">
+          <span id="authStatus" class="auth-status" aria-live="polite"></span>
+          <button id="logoutBtn" class="btn btn-ghost" type="button" hidden>Изход</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="site-main">
+      <div class="container">
+        <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+
+        <section id="academy" class="section" aria-labelledby="academyTitle">
+          <div class="section-head">
+            <h2 id="academyTitle">Еко Академия</h2>
+            <p class="muted">
+              Ключови понятия (глобално затопляне, въглероден отпечатък, рециклиране, устойчиво потребление) и кратка
+              викторина за проверка на знанията.
+            </p>
+          </div>
+
+          <div class="two-col">
+            <div>
+              <h3>Понятия</h3>
+              <div id="conceptsList" class="stack"></div>
+            </div>
+            <div>
+              <h3>Мини-викторина</h3>
+              <form id="quizForm" class="card">
+                <div id="quizQuestions" class="stack"></div>
+                <div class="card-actions">
+                  <button class="btn" type="submit">Провери</button>
+                  <button id="quizResetBtn" class="btn btn-ghost" type="button">Нулирай</button>
+                </div>
+                <div id="quizResult" class="result" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="muted">ЕкоЛайфТракър — училищен проект (HTML/CSS/JS).</div>
+        <div class="muted small">Образователен модул – понятия, инфографики (в бъдеще) и викторина.</div>
+      </div>
+    </footer>
+
+    <script src="./main.js" defer></script>
+  </body>
+</html>
+

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ЕкоЛайфТракър — уеб приложение за информираност, образование и еко-предизвикателства." />
+    <title>ЕкоЛайфТракър</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Към съдържанието</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">ELT</div>
+          <div class="brand-text">
+            <div class="brand-name">ЕкоЛайфТракър</div>
+            <div class="brand-tagline">Информираност • Образование • Действие</div>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Основна навигация">
+          <a class="nav-link is-active" href="index.html">Начало</a>
+          <a class="nav-link" href="info.html">Информация</a>
+          <a class="nav-link" href="academy.html">Еко Академия</a>
+          <a class="nav-link" href="challenges.html">Предизвикателства</a>
+          <a class="nav-link" href="stats.html">Статистика</a>
+          <a class="nav-link" href="profile.html">Профил</a>
+        </nav>
+
+        <div class="auth-mini">
+          <span id="authStatus" class="auth-status" aria-live="polite"></span>
+          <button id="logoutBtn" class="btn btn-ghost" type="button" hidden>Изход</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="site-main">
+      <div class="container">
+        <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+
+        <section id="home" class="section">
+          <div class="hero">
+            <div class="hero-copy">
+              <h1>По-устойчиви навици, стъпка по стъпка</h1>
+              <p>
+                „ЕкоЛайфТракър“ събира полезна информация, учи ключови понятия и ти помага да участваш в еко-предизвикателства,
+                като проследяваш напредъка си.
+              </p>
+              <div class="hero-actions">
+                <button class="btn" type="button" data-goto="challenges" onclick="document.location='challenges.html'">Започни предизвикателство</button>
+                <button class="btn btn-ghost" type="button" data-goto="academy" onclick="document.location='academy.html'">Научи нещо ново</button>
+              </div>
+              <div class="hero-badges" aria-label="Ключови функции">
+                <div class="badge">Филтрирани теми</div>
+                <div class="badge">Мини-викторина</div>
+                <div class="badge">Точки и нива</div>
+                <div class="badge">Проста статистика</div>
+              </div>
+            </div>
+            <div class="hero-panel" aria-label="Бърз преглед">
+              <div class="panel-card">
+                <div class="panel-title">Днес</div>
+                <div class="panel-value" id="todayTipTitle">Еко съвет</div>
+                <div class="panel-text" id="todayTipText">Влез в профила си, за да получиш персонализиран съвет.</div>
+              </div>
+              <div class="panel-card">
+                <div class="panel-title">Напредък</div>
+                <div class="panel-value"><span id="homeProgressValue">0</span>/<span id="homeProgressTotal">0</span> мисии</div>
+                <div class="progress" aria-label="Прогрес по предизвикателства">
+                  <div id="homeProgressBar" class="progress-bar" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="muted">ЕкоЛайфТракър — училищен проект (HTML/CSS/JS).</div>
+        <div class="muted small">Възможно бъдещо развитие: backend + база данни, мобилна версия, външни API.</div>
+      </div>
+    </footer>
+
+    <script src="./main.js" defer></script>
+  </body>
+</html>

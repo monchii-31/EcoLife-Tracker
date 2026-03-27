@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="ЕкоЛайфТракър – модул „Статистика“ с обобщени точки, изпълнени мисии и диаграма по категории."
+    />
+    <title>Статистика – ЕкоЛайфТракър</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Към съдържанието</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">ELT</div>
+          <div class="brand-text">
+            <div class="brand-name">ЕкоЛайфТракър</div>
+            <div class="brand-tagline">Информираност • Образование • Действие</div>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Основна навигация">
+          <a class="nav-link" href="index.html">Начало</a>
+          <a class="nav-link" href="info.html">Информация</a>
+          <a class="nav-link" href="academy.html">Еко Академия</a>
+          <a class="nav-link" href="challenges.html">Предизвикателства</a>
+          <a class="nav-link is-active" href="stats.html">Статистика</a>
+          <a class="nav-link" href="profile.html">Профил</a>
+        </nav>
+
+        <div class="auth-mini">
+          <span id="authStatus" class="auth-status" aria-live="polite"></span>
+          <button id="logoutBtn" class="btn btn-ghost" type="button" hidden>Изход</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="site-main">
+      <div class="container">
+        <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+
+        <section id="stats" class="section" aria-labelledby="statsTitle">
+          <div class="section-head">
+            <h2 id="statsTitle">Статистика</h2>
+            <p class="muted">
+              Обобщение на точките, изпълнените мисии и най-добрия резултат от викторината, плюс проста диаграма с мисии по
+              категории.
+            </p>
+          </div>
+
+          <div class="stats-cards">
+            <div class="panel-card">
+              <div class="panel-title">Общо точки</div>
+              <div class="panel-value" id="statsPoints">0</div>
+            </div>
+            <div class="panel-card">
+              <div class="panel-title">Изпълнени мисии</div>
+              <div class="panel-value" id="statsCompleted">0</div>
+            </div>
+            <div class="panel-card">
+              <div class="panel-title">Най-добър резултат (викторина)</div>
+              <div class="panel-value" id="statsQuizBest">0%</div>
+            </div>
+          </div>
+
+          <div class="two-col">
+            <div class="card">
+              <h3>Мисии по категории</h3>
+              <canvas id="statsChart" width="520" height="260" aria-label="Диаграма с мисии по категории"></canvas>
+              <div id="statsChartFallback" class="muted" hidden>Диаграмата не е налична. Виж таблицата по-долу.</div>
+              <div id="statsTable" class="table" aria-label="Таблица с мисии по категории"></div>
+            </div>
+            <div class="card">
+              <h3>Как да ползваш статистиката</h3>
+              <ul class="list">
+                <li>Ако имаш ниски стойности в дадена категория, пробвай мисии от нея.</li>
+                <li>Целта е устойчиви навици, а не „перфектен резултат“.</li>
+                <li>Сравнявай напредъка си във времето (следваща версия).</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="muted">ЕкоЛайфТракър — училищен проект (HTML/CSS/JS).</div>
+        <div class="muted small">Модул „Статистика“ – числови показатели и бар диаграма.</div>
+      </div>
+    </footer>
+
+    <script src="./main.js" defer></script>
+  </body>
+</html>
+
